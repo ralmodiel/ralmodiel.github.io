@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roque Almodiel – AI Engineer · Portfolio</title>
+<meta name="description" content="LLM, RAG and agent systems, SaaS platforms and in-browser AI apps built end to end by Roque Almodiel.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<style>
+  :root {
+    --bg: #f7f8fa; --card: #fff; --ink: #1b2430; --muted: #556070; --line: #dde2ea;
+    --accent: #1f5fa8; --tag: #eaf1fb; --tag-ink: #1d4f8a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f141b; --card: #171e28; --ink: #e6ebf2; --muted: #9aa6b6; --line: #2a3442;
+      --accent: #7fb2ff; --tag: #1d2a3b; --tag-ink: #a9cbff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+  main { max-width: 1080px; margin: 0 auto; padding: 48px 20px 64px; }
+  header h1 { font-size: 2.1rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  header .role { font-size: 1.15rem; color: var(--muted); margin: 0 0 16px; }
+  header p { max-width: 70ch; margin: 0 0 16px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+  .links a { display: inline-block; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--card); text-decoration: none; font-weight: 600; min-height: 44px; line-height: 26px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 4px; }
+  h2 + p { color: var(--muted); margin: 0 0 18px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    padding: 0; margin: 0; list-style: none; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px;
+    display: flex; flex-direction: column; }
+  .card h3 { margin: 0 0 6px; font-size: 1.08rem; }
+  .card p { margin: 0 0 12px; }
+  .card .fact { color: var(--muted); font-size: 0.93rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0 0 14px; list-style: none; }
+  .tags li { background: var(--tag); color: var(--tag-ink); border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; }
+  .card .go { margin-top: auto; display: flex; gap: 16px; font-weight: 600; }
+  .card .go a { padding: 10px 0; }
+  .note { color: var(--muted); font-size: 0.93rem; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Roque V. Almodiel Jr.</h1>
+    <p class="role">AI Engineer · Full-Stack &amp; Platform Engineer · Remote from the Philippines (UTC+8)</p>
+    <p>I build LLM, RAG and agent systems end to end, and the SaaS platforms around them: architecture, code,
+      deployment, testing and upkeep. 27 years in software, from search and data platforms to telecom and finance.
+      I work agent-first with Claude Code, with local models on my own GPUs and scripts that check every number.</p>
+    <ul class="links">
+      <li><a href="https://github.com/ralmodiel">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/rogue-ai-model/">LinkedIn</a></li>
+    </ul>
+  </header>
+
+  <h2>Live AI systems</h2>
+  <p>Official UP Open University deployments, running now.</p>
+  <ul class="grid">
+    <li class="card">
+      <h3>AskOU, a university chatbot</h3>
+      <p>Answers public questions on admission, enrollment and courses for UP Open University, on the web and on
+        Facebook Messenger. A rebuild of the chatbot I first built for UPOU in 2018, now UPOU's official chatbot.</p>
+      <p class="fact">Intent detection runs in the visitor's browser, so the server needs no GPU. 72 bot characters
+        answer from their own crawled sources. Runs 24/7 on AWS.</p>
+      <ul class="tags"><li>RAG</li><li>Transformers.js</li><li>OpenSearch</li><li>Quarkus</li><li>React</li><li>AWS EC2</li></ul>
+      <div class="go"><a href="https://iop.upou.edu.ph/askou/">Open the chatbot</a></div>
+    </li>
+    <li class="card">
+      <h3>Askou Village, a 3D virtual campus</h3>
+      <p>Every AskOU bot stands on a 3D model of the UPOU campus as a character you walk up to and ask, on a
+        desktop, a phone or a VR headset.</p>
+      <p class="fact">Questions go to the AskOU chat API and come back as its answers. Animated animals and
+        links that open on a bot. Built on the Seiza 3D platform.</p>
+      <ul class="tags"><li>3D</li><li>WebXR</li><li>TypeScript</li><li>Cloudflare Workers</li></ul>
+      <div class="go"><a href="https://iop.upou.edu.ph/askou-village/b/admissions">Enter the village</a></div>
+    </li>
+  </ul>
+
+  <h2>AI apps you can try</h2>
+  <p>Static sites on GitHub Pages: the AI runs in your browser, with no backend to keep up.</p>
+  <ul class="grid">
+    <li class="card">
+      <h3>IJODeL reader</h3>
+      <p>Reader, search and FAQ chat over an open-access journal on distance e-learning.</p>
+      <p class="fact">116 articles, 2,510 embedded passages, hybrid keyword and vector search; summaries and FAQs
+        generated by a local LLM.</p>
+      <ul class="tags"><li>RAG</li><li>bge-small</li><li>React</li></ul>
+      <div class="go"><a href="https://ralmodiel.github.io/upou-ijodel-concept/">Open app</a>
+        <a href="https://github.com/ralmodiel/upou-ijodel-concept">Source</a></div>
+    </li>
+    <li class="card">
+      <h3>UPOU Repository concept</h3>
+      <p>Search and browse over a university's DSpace research repository.</p>
+      <p class="fact">785 records with OCR and LLM summaries; hybrid search scores hit@1 0.86 and hit@5 1.00 on a
+        50-query eval.</p>
+      <ul class="tags"><li>Semantic search</li><li>Evals</li><li>React</li></ul>
+      <div class="go"><a href="https://ralmodiel.github.io/upou-repository-concept/">Open app</a>
+        <a href="https://github.com/ralmodiel/upou-repository-concept">Source</a></div>
+    </li>
+    <li class="card">
+      <h3>CV Highlighter</h3>
+      <p>Marks the parts of a CV that match a job ad, then edits your PDF or Word file in place.</p>
+      <p class="fact">Keyword, alias and meaning-based matching with an embedding model running in the browser.</p>
+      <ul class="tags"><li>Embeddings</li><li>Transformers.js</li><li>React</li></ul>
+      <div class="go"><a href="https://ralmodiel.github.io/cv-jobdesc-match-highlight/">Open app</a>
+        <a href="https://github.com/ralmodiel/cv-jobdesc-match-highlight">Source</a></div>
+    </li>
+    <li class="card">
+      <h3>Topic Planner</h3>
+      <p>Plans a PRISMA 2020 systematic review: the question, search strings for PubMed, Scopus and Web of
+        Science, the flow diagram and a Word export.</p>
+      <p class="fact">Optional AI helper: Qwen2.5-0.5B running in the browser.</p>
+      <ul class="tags"><li>Small LLM</li><li>In-browser</li><li>TypeScript</li></ul>
+      <div class="go"><a href="https://ralmodiel.github.io/concept-topic-planner/">Open app</a>
+        <a href="https://github.com/ralmodiel/concept-topic-planner">Source</a></div>
+    </li>
+    <li class="card">
+      <h3>UPOU Format Check</h3>
+      <p>Checks a thesis or capstone manuscript against all 38 items of a format checklist and writes the review
+        comments as a Word or PDF file.</p>
+      <p class="fact">Reads Word, PDF, ODT and RTF in the browser; nothing leaves the device.</p>
+      <ul class="tags"><li>Document parsing</li><li>TypeScript</li></ul>
+      <div class="go"><a href="https://ralmodiel.github.io/upou-manuscript-checker/">Open app</a>
+        <a href="https://github.com/ralmodiel/upou-manuscript-checker">Source</a></div>
+    </li>
+    <li class="card">
+      <h3>UPOU OER</h3>
+      <p>A streaming-style browser for a university's open educational videos.</p>
+      <p class="fact">Catalogue built by a crawler; every video opens with a 10-second promo reel generated from its
+        data.</p>
+      <ul class="tags"><li>Generated video</li><li>React</li></ul>
+      <div class="go"><a href="https://ralmodiel.github.io/upou-oer-poc/">Open app</a>
+        <a href="https://github.com/ralmodiel/upou-oer-poc">Source</a></div>
+    </li>
+    <li class="card">
+      <h3>AI Engineer Study Library</h3>
+      <p>A free study plan for becoming an AI engineer, with week-by-week tracks and a link back to every source.</p>
+      <p class="fact">Summaries drafted with an AI model, then checked by hand.</p>
+      <ul class="tags"><li>Content pipeline</li><li>Static site</li></ul>
+      <div class="go"><a href="https://ralmodiel.github.io/ai-study-library/">Open app</a>
+        <a href="https://github.com/ralmodiel/ai-study-library">Source</a></div>
+    </li>
+    <li class="card">
+      <h3>Local AI from a hardware stash</h3>
+      <p>A hybrid AI harness: Claude Code orchestrates, local models on my own GPUs do the bulk work.</p>
+      <p class="fact">30+ open models and 10 inference engines benchmarked against 80 seeded bugs; about 1.1M
+        Claude tokens saved over 4 measured days.</p>
+      <ul class="tags"><li>llama.cpp</li><li>MCP</li><li>Benchmarks</li></ul>
+      <div class="go"><a href="https://ralmodiel.github.io/local-ai-harness/">Read the write-up</a>
+        <a href="https://github.com/ralmodiel/local-ai-harness">Source</a></div>
+    </li>
+  </ul>
+
+  <h2>Private products</h2>
+  <p>Source not public; walkthroughs on request.</p>
+  <ul class="grid">
+    <li class="card">
+      <h3>AIX, a code index for AI coding agents</h3>
+      <p>A Rust CLI and MCP server that answers code questions for Claude Code, Cursor, GitHub Copilot, Codex and
+        Gemini CLI in one bounded call.</p>
+      <p class="fact">On one 6,500-commit repo: 65,713 agent queries in 7 weeks, about 31.7M tokens saved (the
+        tool's own estimate). Open source planned.</p>
+      <ul class="tags"><li>Rust</li><li>MCP</li><li>SQLite FTS5</li><li>Embeddings</li></ul>
+    </li>
+    <li class="card">
+      <h3>SchAiel, a school management SaaS</h3>
+      <p>A multi-tenant platform for Philippine DepEd schools, with 128 REST resources and 208 pages.</p>
+      <p class="fact">AWS deployment as code (Copilot, Fargate, Aurora Serverless v2). Built with an agent-driven QA
+        loop.</p>
+      <ul class="tags"><li>Quarkus</li><li>React 19</li><li>PostgreSQL</li><li>Keycloak</li><li>AWS</li></ul>
+    </li>
+    <li class="card">
+      <h3>RPTA, real property tax SaaS</h3>
+      <p>Assessment and collection for Philippine local governments, replacing two legacy MS Access apps.</p>
+      <p class="fact">A database per tenant, a Keycloak realm per municipality, migrated records with provenance on
+        every row.</p>
+      <ul class="tags"><li>Multi-tenant</li><li>Quarkus</li><li>React</li><li>PostgreSQL</li></ul>
+    </li>
+  </ul>
+
+  <footer>
+    <p class="note">IJODeL reader, UPOU Repository concept, UPOU Format Check and UPOU OER are independent proofs of concept, not official UP Open University services.</p>
+  </footer>
+</main>
+</body>
+</html>
