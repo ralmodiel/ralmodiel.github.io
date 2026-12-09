@@ -61,6 +61,7 @@
   .stats li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; box-shadow: var(--shadow); }
   .stats b { display: block; font: 700 1.65rem/1.2 Georgia, serif; color: var(--navy); }
   .stats span { color: var(--muted); font-size: .92rem; }
+  .stats .arrow { color: var(--teal); font: 700 1em/1 system-ui, sans-serif; margin: 0 .2em; }
   main { padding-bottom: 56px; }
   h2 { font: 700 1.45rem/1.3 Georgia, serif; color: var(--navy); margin: 56px 0 4px; padding-left: 12px; border-left: 4px solid var(--teal); }
   h2 + p { color: var(--muted); margin: 0 0 20px; max-width: 75ch; }
@@ -86,7 +87,8 @@
   .card.noimg { border-top: 4px solid var(--teal); }
   .card.static:hover { transform: none; box-shadow: var(--shadow); }
   .role span { display: inline-block; }
-  .offer { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px 28px;
+  .role .sep { padding: 0 .45em; }
+  .offer { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 14px 32px;
     padding: 0; margin: 0; list-style: none; }
   .offer div { padding-left: 14px; border-left: 3px solid var(--line); }
   .offer dt { font-weight: 700; color: var(--navy); }
@@ -99,6 +101,8 @@
   .timeline h3 { font-size: 1.02rem; margin: 0; }
   .timeline p { margin: 2px 0 0; max-width: 80ch; }
   .note { color: var(--muted); font-size: .92rem; }
+  .also { margin: 18px 0 0; }
+  .also a { display: inline-block; padding: 11px 0; margin: -11px 0; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .skip { position: absolute; left: -999px; padding: 10px 14px; line-height: 26px; }
   .skip:focus { left: 8px; top: 8px; background: #fff; color: #1f3a5f; padding: 10px 14px; z-index: 9; border-radius: 8px; }
@@ -126,11 +130,10 @@
   <div class="wrap">
     <span class="pill">Open to remote roles and contracts</span>
     <h1>Roque V. Almodiel Jr.</h1>
-    <p class="role"><span>AI Engineer</span><span class="sep" aria-hidden="true"> · </span><span>Full-Stack &amp; Platform Engineer</span><span class="sep" aria-hidden="true"> · </span><span>Philippines (UTC+8), remote</span></p>
+    <p class="role"><span>AI Engineer</span><span class="sep" aria-hidden="true">·</span><span>Full-Stack &amp; Platform Engineer</span><span class="sep" aria-hidden="true">·</span><span>Philippines (UTC+8), remote</span></p>
     <p>I build LLM, RAG and agent systems end to end, and the SaaS platforms around them: architecture, code,
-      deployment, testing and upkeep. 27 years in software, from search and data platforms to telecom and finance.
-      I have built chatbots since 2003, led teams, and worked directly with clients in the US and Europe.
-      I build with AI agents in Claude Code, run local models on my own GPUs, and check every number with scripts.</p>
+      deployment, testing and upkeep. 27 years in software, chatbots since 2003, and teams and clients in the US and
+      Europe. I build with AI agents in Claude Code and check every number with scripts.</p>
     <ul class="cta">
       <li><a class="primary" href="https://www.linkedin.com/in/rogue-ai-model/">Message me on LinkedIn</a></li>
       <li><a href="https://github.com/ralmodiel">GitHub</a></li>
@@ -145,7 +148,7 @@
   <ul class="stats" aria-label="Highlights">
     <li><b>2 official</b><span>UPOU AI deployments, live</span></li>
     <li><b>86% top-1</b><span>right record ranked first in a 50-query retrieval test</span></li>
-    <li><b>3 days <span aria-hidden="true">→</span><span class="sr"> to </span>6 h</b><span>bulk upload runs, for Standards Australia</span></li>
+    <li><b>3 days <span class="arrow" aria-hidden="true">→</span><span class="sr"> to </span>6 h</b><span>bulk upload runs, for Standards Australia</span></li>
     <li><b>27 years</b><span>building production software</span></li>
   </ul>
 
@@ -156,13 +159,12 @@
       Elasticsearch, OpenSearch and MarkLogic.</dd></div>
     <div><dt>AI agents and MCP</dt><dd>MCP servers and agent skills for Claude Code, Cursor, GitHub Copilot, OpenAI
       Codex and Gemini CLI, plus Claude Code hooks; local and open models.</dd></div>
-    <div><dt>Automation and data pipelines</dt><dd>Pricing automated across 81,909 ISO and IEC publications; bulk runs cut
-      from 3 days to 6 hours.</dd></div>
+    <div><dt>Automation and data pipelines</dt><dd>Ingestion and pricing pipelines for a standards publisher, with pricing automated
+      across 81,909 ISO and IEC publications.</dd></div>
     <div><dt>SaaS, end to end</dt><dd>Multi-tenant platforms from architecture to AWS deployment as code; REST APIs and webhooks;
       CI/CD on GitHub Actions and Azure DevOps; Docker, PostgreSQL, Keycloak.</dd></div>
-    <div><dt>Languages</dt><dd>Python, Java, TypeScript and JavaScript (React, Node.js), C# and .NET, Rust, SQL.</dd></div>
-    <div><dt>Teams and clients</dt><dd>Led teams; worked directly with clients in the US and Europe, and with telecom operators across Asia-Pacific.</dd></div>
   </dl>
+  <p class="note also">Also: Python, Java, TypeScript and JavaScript (React, Node.js), C# and .NET, Rust, SQL.</p>
 
   <h2 id="live">Live AI systems</h2>
   <p>Official UP Open University (UPOU) deployments, running now.</p>
@@ -270,30 +272,6 @@
           <a href="https://github.com/ralmodiel/upou-manuscript-checker" aria-label="Source: UPOU Format Check on GitHub">Source</a></div>
       </div>
     </li>
-    <li class="card">
-      <img src="img/oer.jpg" width="640" height="400" loading="lazy" decoding="async" alt="UPOU OER's streaming-style catalog of open educational videos">
-      <div class="body">
-        <h3>UPOU OER</h3>
-        <p>A streaming-style browser for a university's open educational videos.</p>
-        <p class="fact">Catalog built by a crawler; every video opens with an animated 10-second promo reel generated
-          from its data.</p>
-        <ul class="tags"><li>Generated video</li><li>React</li></ul>
-        <div class="go"><a href="https://ralmodiel.github.io/upou-oer-poc/" aria-label="Open app: UPOU OER">Open app</a>
-          <a href="https://github.com/ralmodiel/upou-oer-poc" aria-label="Source: UPOU OER on GitHub">Source</a></div>
-      </div>
-    </li>
-    <li class="card">
-      <img src="img/study-library.jpg" width="640" height="400" loading="lazy" decoding="async" alt="The AI Engineer Study Library's front page">
-      <div class="body">
-        <h3>AI Engineer Study Library</h3>
-        <p>A content pipeline that turns two AI educators' free lessons into a week-by-week study plan, with a link
-          back to every source.</p>
-        <p class="fact">Summaries drafted with an AI model, then checked by hand.</p>
-        <ul class="tags"><li>Content pipeline</li><li>Static site</li></ul>
-        <div class="go"><a href="https://ralmodiel.github.io/ai-study-library/" aria-label="Open app: AI Engineer Study Library">Open app</a>
-          <a href="https://github.com/ralmodiel/ai-study-library" aria-label="Source: AI Engineer Study Library on GitHub">Source</a></div>
-      </div>
-    </li>
     <li class="card noimg">
       <div class="body">
         <span class="badge">Demo on request</span>
@@ -309,6 +287,10 @@
       </div>
     </li>
   </ul>
+
+  <p class="note also">Also: <a href="https://ralmodiel.github.io/upou-oer-poc/">UPOU OER</a>, a streaming-style browser for
+    a university's open educational videos, and the <a href="https://ralmodiel.github.io/ai-study-library/">AI Engineer
+    Study Library</a>, a content pipeline that turns free lessons into a week-by-week study plan.</p>
 
   <h2 id="products">SaaS platforms and agent tools</h2>
   <p>Private: source not public.</p>
