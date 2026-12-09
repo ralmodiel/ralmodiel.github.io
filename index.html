@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Roque Almodiel – AI Engineer · Portfolio</title>
+<title>Roque Almodiel – AI Engineer &amp; Full-Stack Engineer, Remote</title>
 <meta name="description" content="LLM, RAG and agent systems, SaaS platforms and in-browser AI apps built end to end by Roque Almodiel.">
 <link rel="canonical" href="https://ralmodiel.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a5f'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23fff' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ralmodiel.github.io/">
-<meta property="og:title" content="Roque Almodiel – AI Engineer · Portfolio">
+<meta property="og:title" content="Roque Almodiel – AI Engineer &amp; Full-Stack Engineer, Remote">
 <meta property="og:description" content="LLM, RAG and agent systems, SaaS platforms and in-browser AI apps built end to end.">
 <meta property="og:image" content="https://ralmodiel.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -82,6 +82,10 @@
   .card.noimg { border-top: 4px solid var(--teal); }
   .card.static:hover { transform: none; box-shadow: var(--shadow); }
   .role span { display: inline-block; }
+  .offer { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px 28px;
+    padding: 0; margin: 0; list-style: none; }
+  .offer li { padding-left: 14px; border-left: 3px solid var(--band); }
+  .offer b { display: block; color: var(--navy); }
   .timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--line); }
   .timeline li { position: relative; padding: 0 0 18px 22px; }
   .timeline li::before { content: ""; position: absolute; left: -7px; top: 7px; width: 12px; height: 12px; border-radius: 50%;
@@ -114,23 +118,39 @@
     <p class="role"><span>AI Engineer</span> · <span>Full-Stack &amp; Platform Engineer</span> · <span>Philippines (UTC+8), remote</span></p>
     <p>I build LLM, RAG and agent systems end to end, and the SaaS platforms around them: architecture, code,
       deployment, testing and upkeep. 27 years in software, from search and data platforms to telecom and finance.
+      I have built chatbots since 2003, led teams, and worked directly with clients in the US and Europe.
       I build with AI agents in Claude Code, run local models on my own GPUs, and check every number with scripts.</p>
     <ul class="cta">
       <li><a class="primary" href="https://www.linkedin.com/in/rogue-ai-model/">Message me on LinkedIn</a></li>
       <li><a href="https://github.com/ralmodiel">GitHub</a></li>
     </ul>
     <nav class="jump" aria-label="On this page">
-      <a href="#live">Live systems</a><a href="#apps">Apps to try</a><a href="#products">Private products</a><a href="#experience">Experience</a>
+      <a href="#live">Live systems</a><a href="#apps">Apps to try</a><a href="#products">SaaS &amp; tools</a><a href="#experience">Experience</a>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
   <ul class="stats" aria-label="Highlights">
-    <li><b>27 years</b><span>building production software</span></li>
-    <li><b>2 official</b><span>UP Open University AI deployments, live</span></li>
+    <li><b>2 official</b><span>UPOU AI deployments, live</span></li>
+    <li><b>86% top-1</b><span>right record ranked first in a 50-query retrieval test</span></li>
     <li><b>3 days → 6 h</b><span>bulk upload runs, for Standards Australia</span></li>
-    <li><b>31.7M tokens</b><span>AI tokens saved by AIX, my code-search tool (its own estimate)</span></li>
+    <li><b>27 years</b><span>building production software</span></li>
+  </ul>
+
+  <h2 id="offer">What I can do for you</h2>
+  <p>Built and shipped, with proof further down this page.</p>
+  <ul class="offer">
+    <li><b>RAG and semantic search</b>Hybrid keyword and vector search with retrieval tests; LLM summaries and FAQs;
+      Elasticsearch, OpenSearch and MarkLogic.</li>
+    <li><b>AI agents and MCP</b>MCP servers, agent skills and hooks for Claude Code, Cursor, GitHub Copilot, OpenAI
+      Codex and Gemini CLI; local and open models.</li>
+    <li><b>Automation and data pipelines</b>Pricing automated across 81,909 ISO and IEC publications; bulk runs cut
+      from 3 days to 6 hours.</li>
+    <li><b>SaaS, end to end</b>Multi-tenant platforms from architecture to AWS deployment as code; CI/CD on GitHub
+      Actions and Azure DevOps; Docker, PostgreSQL, Keycloak.</li>
+    <li><b>Languages</b>Python, Java, TypeScript and JavaScript (React, Node.js), C# and .NET, Rust, SQL.</li>
+    <li><b>Teams and clients</b>Led teams; worked directly with clients in the US, Europe and Asia-Pacific.</li>
   </ul>
 
   <h2 id="live">Live AI systems</h2>
@@ -142,9 +162,9 @@
         <h3>Askou, a university chatbot</h3>
         <p>Answers public questions on admission, enrollment and courses for UP Open University, on the web and on
           Facebook Messenger. A rebuild of the chatbot I first built for UPOU in 2018, now UPOU's official chatbot.</p>
-        <p class="fact">Intent detection runs in the visitor's browser, so the server needs no GPU. 72 bot characters
+        <p class="fact">Intent detection runs in the visitor's browser, so the server needs no GPU or hosted LLM. 72 bot characters
           answer from their own crawled sources. Runs 24/7 on AWS.</p>
-        <ul class="tags"><li>RAG</li><li>Transformers.js</li><li>OpenSearch</li><li>Quarkus</li><li>React</li><li>AWS EC2</li></ul>
+        <ul class="tags"><li>Intent model</li><li>Transformers.js</li><li>OpenSearch</li><li>Quarkus</li><li>React</li><li>AWS EC2</li></ul>
         <div class="go"><a href="https://iop.upou.edu.ph/askou/">Open the chatbot</a></div>
       </div>
     </li>
@@ -176,6 +196,19 @@
         <ul class="tags"><li>RAG</li><li>bge-small</li><li>React</li></ul>
         <div class="go"><a href="https://ralmodiel.github.io/upou-ijodel-concept/">Open app</a>
           <a href="https://github.com/ralmodiel/upou-ijodel-concept">Source</a></div>
+      </div>
+    </li>
+    <li class="card">
+      <img src="img/harness.jpg" width="640" height="400" loading="lazy" decoding="async" alt="The Local AI from a Hardware Stash write-up with benchmark videos">
+      <div class="body">
+        <h3>Hybrid AI harness: Claude Code with local models</h3>
+        <p>Claude Code directs the work; local models on my own GPUs do the bulk reading. Write-up: "Local AI from a
+          hardware stash".</p>
+        <p class="fact">30+ open models and 10 inference engines benchmarked against 80 seeded bugs; about 1.1M
+          Claude tokens saved, net, over 4 measured days.</p>
+        <ul class="tags"><li>llama.cpp</li><li>MCP</li><li>Benchmarks</li></ul>
+        <div class="go"><a href="https://ralmodiel.github.io/local-ai-harness/">Read the write-up</a>
+          <a href="https://github.com/ralmodiel/local-ai-harness">Source</a></div>
       </div>
     </li>
     <li class="card">
@@ -241,24 +274,12 @@
       <img src="img/study-library.jpg" width="640" height="400" loading="lazy" decoding="async" alt="The AI Engineer Study Library's front page">
       <div class="body">
         <h3>AI Engineer Study Library</h3>
-        <p>A free study plan for becoming an AI engineer, with week-by-week tracks and a link back to every source.</p>
+        <p>A content pipeline that turns two AI educators' free lessons into a week-by-week study plan, with a link
+          back to every source.</p>
         <p class="fact">Summaries drafted with an AI model, then checked by hand.</p>
         <ul class="tags"><li>Content pipeline</li><li>Static site</li></ul>
         <div class="go"><a href="https://ralmodiel.github.io/ai-study-library/">Open app</a>
           <a href="https://github.com/ralmodiel/ai-study-library">Source</a></div>
-      </div>
-    </li>
-    <li class="card">
-      <img src="img/harness.jpg" width="640" height="400" loading="lazy" decoding="async" alt="The Local AI from a Hardware Stash write-up with benchmark videos">
-      <div class="body">
-        <h3>Hybrid AI harness: Claude Code with local models</h3>
-        <p>Claude Code directs the work; local models on my own GPUs do the bulk reading. Write-up: "Local AI from a
-          hardware stash".</p>
-        <p class="fact">30+ open models and 10 inference engines benchmarked against 80 seeded bugs; about 1.1M
-          Claude tokens saved, net, over 4 measured days.</p>
-        <ul class="tags"><li>llama.cpp</li><li>MCP</li><li>Benchmarks</li></ul>
-        <div class="go"><a href="https://ralmodiel.github.io/local-ai-harness/">Read the write-up</a>
-          <a href="https://github.com/ralmodiel/local-ai-harness">Source</a></div>
       </div>
     </li>
     <li class="card noimg">
@@ -277,8 +298,8 @@
     </li>
   </ul>
 
-  <h2 id="products">Private products</h2>
-  <p>Source not public.</p>
+  <h2 id="products">SaaS platforms and agent tools</h2>
+  <p>Private: source not public.</p>
   <ul class="grid">
     <li class="card noimg static">
       <div class="body">
@@ -316,6 +337,9 @@
   <h2 id="experience">Experience</h2>
   <p>Selected roles from 27 years; the full history is on LinkedIn.</p>
   <ol class="timeline">
+    <li><span class="when">Jun 2026 – now</span><h3>Founder and Engineer, AIEL</h3>
+      <p>Build and run my own SaaS products and AI tools (above), from architecture to deployment, testing and
+        maintenance.</p></li>
     <li><span class="when">Oct 2023 – now</span><h3>Software Engineering Contractor, Datavid</h3>
       <p>For Standards Australia, cut bulk upload and price-update runs from about 3 days to 6 hours on a MarkLogic,
         .NET and React platform, and automated pricing across 81,909 ISO and IEC publications. For ASTM International,
@@ -323,6 +347,9 @@
     <li><span class="when">Mar 2022 – Oct 2023</span><h3>Senior Technical Lead, HCLTech</h3>
       <p>Accountable for the team's deliverables on HCL Digital Experience; led a sales initiative with partners and
         customers in the Netherlands, Italy and the US.</p></li>
+    <li><span class="when">Jul 2018 – Feb 2020</span><h3>Consultant and Full-Stack Developer, UP Open University</h3>
+      <p>Architect and sole developer of the first Askou chatbot and central search: crawled all UPOU sites into
+        Elasticsearch, trained Wit.ai NLP in English and Tagalog, and added Facebook Messenger.</p></li>
     <li><span class="when">Oct 2016 – Feb 2018</span><h3>Senior Field Engineer, MarkLogic</h3>
       <p>Deployed and tuned 3 MarkLogic clusters of 8 nodes each, with high availability and disaster recovery, for
         the Philippine Government Common Platform.</p></li>
