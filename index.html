@@ -114,7 +114,7 @@
     <p class="role"><span>AI Engineer</span> · <span>Full-Stack &amp; Platform Engineer</span> · <span>Philippines (UTC+8), remote</span></p>
     <p>I build LLM, RAG and agent systems end to end, and the SaaS platforms around them: architecture, code,
       deployment, testing and upkeep. 27 years in software, from search and data platforms to telecom and finance.
-      I work agent-first with Claude Code, with local models on my own GPUs and scripts that check every number.</p>
+      I build with AI agents in Claude Code, run local models on my own GPUs, and check every number with scripts.</p>
     <ul class="cta">
       <li><a class="primary" href="https://www.linkedin.com/in/rogue-ai-model/">Message me on LinkedIn</a></li>
       <li><a href="https://github.com/ralmodiel">GitHub</a></li>
@@ -129,12 +129,12 @@
   <ul class="stats" aria-label="Highlights">
     <li><b>27 years</b><span>building production software</span></li>
     <li><b>2 official</b><span>UP Open University AI deployments, live</span></li>
-    <li><b>3 days → 6 h</b><span>bulk runs on Standards Australia's platform</span></li>
-    <li><b>31.7M tokens</b><span>saved for coding agents by AIX (its own estimate)</span></li>
+    <li><b>3 days → 6 h</b><span>bulk upload runs, for Standards Australia</span></li>
+    <li><b>31.7M tokens</b><span>AI tokens saved by AIX, my code-search tool (its own estimate)</span></li>
   </ul>
 
   <h2 id="live">Live AI systems</h2>
-  <p>Official UP Open University deployments, running now.</p>
+  <p>Official UP Open University (UPOU) deployments, running now.</p>
   <ul class="grid two">
     <li class="card">
       <img src="img/askou.jpg" width="640" height="400" alt="The Askou chatbot answering a question about UP Open University">
@@ -154,8 +154,8 @@
         <h3>Askou Village, a 3D virtual campus</h3>
         <p>Every Askou bot stands on a 3D model of the UPOU campus as a character you walk up to and ask, on a
           desktop, a phone or a VR headset.</p>
-        <p class="fact">Questions go to the Askou chat API and come back as its answers. Animated animals and
-          links that open on a bot. Built on the Seiza 3D platform.</p>
+        <p class="fact">Each bot answers through the Askou chat API. Extras: animated animals and shareable links
+          that open on one bot. Built on the Seiza 3D platform.</p>
         <ul class="tags"><li>3D</li><li>VR</li><li>TypeScript</li><li>Cloudflare Workers</li></ul>
         <div class="go"><a href="https://iop.upou.edu.ph/askou-village/b/admissions">Enter the village</a></div>
       </div>
@@ -163,7 +163,7 @@
   </ul>
 
   <h2 id="apps">AI apps you can try</h2>
-  <p>Static sites on GitHub Pages: the AI runs in your browser, with no backend to keep up. All are open to try
+  <p>Static sites on GitHub Pages: the AI runs in your browser, so there is no server to maintain. All are open to try
     except the Adviser–Advisee matcher, which is demoed on request.</p>
   <ul class="grid">
     <li class="card">
@@ -251,8 +251,9 @@
     <li class="card">
       <img src="img/harness.jpg" width="640" height="400" loading="lazy" decoding="async" alt="The Local AI from a Hardware Stash write-up with benchmark videos">
       <div class="body">
-        <h3>Local AI from a hardware stash</h3>
-        <p>A hybrid AI harness: Claude Code orchestrates, local models on my own GPUs do the bulk work.</p>
+        <h3>Hybrid AI harness: Claude Code with local models</h3>
+        <p>Claude Code directs the work; local models on my own GPUs do the bulk reading. Write-up: "Local AI from a
+          hardware stash".</p>
         <p class="fact">30+ open models and 10 inference engines benchmarked against 80 seeded bugs; about 1.1M
           Claude tokens saved, net, over 4 measured days.</p>
         <ul class="tags"><li>llama.cpp</li><li>MCP</li><li>Benchmarks</li></ul>
@@ -264,8 +265,8 @@
       <div class="body">
         <span class="badge">Demo on request</span>
         <h3>Adviser–Advisee matcher</h3>
-        <p>Part of the UPOU Repository concept: matches a graduate student's thesis topics to UPOU faculty
-          advisers and proposes a balanced panel of 3 or 4.</p>
+        <p>Matches a graduate student's thesis topics to UPOU faculty advisers and proposes a balanced panel of 3
+          or 4. Part of the UPOU Repository concept.</p>
         <p class="fact">Ranks advisers by their own works, international publications and the theses they have
           advised, with an optional in-browser meaning match; a coverage matrix shows who covers which topic.
           Adviser data is encrypted, and nothing a student types leaves the browser.</p>
@@ -283,8 +284,8 @@
       <div class="body">
         <span class="badge">Private</span>
         <h3>AIX, a code index for AI coding agents</h3>
-        <p>A Rust CLI and MCP server that answers code questions for Claude Code, Cursor, GitHub Copilot, Codex and
-          Gemini CLI in one bounded call.</p>
+        <p>A code-search tool that answers questions about a codebase for AI coding assistants (Claude Code, Cursor,
+          GitHub Copilot, Codex, Gemini CLI) in one short call.</p>
         <p class="fact">On one large codebase: 65,713 agent queries in 7 weeks, about 31.7M tokens saved (the
           tool's own estimate). Open source planned.</p>
         <ul class="tags"><li>Rust</li><li>MCP</li><li>SQLite FTS5</li><li>Embeddings</li></ul>
@@ -303,10 +304,10 @@
     <li class="card noimg static">
       <div class="body">
         <span class="badge">Private</span>
-        <h3>RPTA, real property tax SaaS</h3>
+        <h3>RPTA, a real property tax SaaS</h3>
         <p>Assessment and collection for Philippine local governments, replacing two legacy Microsoft Access apps.</p>
-        <p class="fact">A database per tenant, a Keycloak realm per municipality, migrated records with provenance on
-          every row.</p>
+        <p class="fact">Each municipality gets its own database and Keycloak realm; migrated records keep their
+          provenance on every row.</p>
         <ul class="tags"><li>Multi-tenant</li><li>Quarkus</li><li>React</li><li>PostgreSQL</li></ul>
       </div>
     </li>
@@ -329,7 +330,7 @@
       <p>Finance BI lead: archived a 3 TB, 13-billion-row database and led support for 3,000+ processes; led OTC
         portfolio reconciliation required by CFTC and ESMA. Hired as permanent staff after 6 months, then promoted.</p></li>
     <li><span class="when">Mar 2010 – Jan 2013</span><h3>Senior Software Engineer, Efficio</h3>
-      <p>Made a Lucene search engine that indexes video catalogs for networks such as CNN 7x faster.</p></li>
+      <p>Made a Lucene search engine 7x faster; networks such as CNN used it to index video catalogs.</p></li>
     <li><span class="when">May 2003 – Jun 2007</span><h3>Senior Software Engineer, Gemalto (expatriate, Beijing)</h3>
       <p>Delivered integrations for 11 telecom operators in 9 countries, on site in their data centers across
         Asia-Pacific.</p></li>
